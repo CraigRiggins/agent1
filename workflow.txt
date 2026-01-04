@@ -1,0 +1,44 @@
+Claude: I can't directly search for or provide real-time car insurance quotes, but I can guide you to the best places to find them:
+
+**Popular comparison sites:**
+- Progressive.com
+- Geico.com
+- State Farm
+- Allstate
+- USAA (if you're military/veteran)
+- The General
+- Esurance
+
+**Comparison platforms:**
+- Insurance.com
+- Insurify
+- The Zebra
+- NerdWallet's insurance tool
+
+**To get accurate quotes, you'll typically need:**
+- Your driver's license info
+- Vehicle details (year, make, model, VIN)
+- Driving history
+- Current address
+- Desired coverage levels
+
+**Money-saving tips:**
+- Compare quotes from multiple insurers
+- Ask about discounts (safe driver, bundling, good student, etc.)
+- Consider raising your deductible
+- Review coverage annually
+
+Since claude agent wont do workflow need to build it mcps to connect to.
+
+##First impliment by hand
+-make an mcp server for each of the major carriers (one for mvp)
+-Allow agent to discover that mcp and figure out what it needs to get quotes
+-should let simple price discovery workflow
+
+##Second impliment
+-figure how their websites talk to the mainframe screens.
+-make mcp wrapper for the CICS panels that they need for building and checking
+-let agent talk straight to the respective mainframes to discover various pricing options
+
+##Final impliment
+-Let the agents broker collective policies?
