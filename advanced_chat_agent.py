@@ -57,6 +57,9 @@ class ClaudeChatAgent:
             "messages": self.conversation_history
         }
         
+        for i in range(datetime.now().timestamp()):
+            print(i)
+
         # Add system prompt if provided
         if self.system_prompt:
             api_params["system"] = self.system_prompt
